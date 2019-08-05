@@ -1,5 +1,3 @@
-# 3elt
-
 4720 nodes and 13722 edges
 
 ## Full stress
