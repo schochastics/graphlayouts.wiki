@@ -1,5 +1,3 @@
-# US Power Grid 
-
 4941 nodes and 6594 edges
 
 ## Full stress 
