@@ -1,4 +1,4 @@
-11738 nodes and 67828 edges
+11738 nodes and 67828 edges (existing edge weights were ignored)
 
 ## Full stress 
 -
