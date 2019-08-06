@@ -12,9 +12,9 @@ Runtime: 3.4s
 Runtime: 5.6s  
 ![sparsestress100](https://user-images.githubusercontent.com/17147355/62462328-0985bd00-b77f-11e9-8008-463f8a43b271.png)
 
-## lgl layout (from `igraph`)
-Runtime: 11.5s  
-![lgl](https://user-images.githubusercontent.com/17147355/62462324-08ed2680-b77f-11e9-87f7-dc1a7d2c1bc4.png)
+## drl layout (from `igraph`)
+Runtime: 6.9s  
+![drl](https://user-images.githubusercontent.com/17147355/62538989-060c3780-b84c-11e9-8e0a-61d354ca0a9a.png)
 
 ## Full MDS (from `igraph`)
 Runtime: 114s  
